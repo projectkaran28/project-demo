@@ -1,2 +1,2 @@
 # project-demo
-learn git and github
+learn git and github.
